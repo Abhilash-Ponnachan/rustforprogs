@@ -1,0 +1,23 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "chapter01/hello_world"
+		},
+		{
+			"path": "chapter01/variables"
+		},
+		{
+			"path": "chapter01/compound_types"
+		},
+		{
+			"path": "chapter02/functions"
+		},
+		{
+			"path": "chapter02/control_flow"
+		}
+	],
+	"settings": {}
+}
